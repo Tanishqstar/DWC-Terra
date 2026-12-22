@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+._*
+
+# Slicer / CAD temp files
+*.gcode
+*.3mf.bak
+*.stl.bak
+*.tmp
+*.swp
+*~
